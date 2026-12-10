@@ -38,8 +38,7 @@ WebDev-L1-LandingPage/
 ```
 
 ## 🌐 Live Demo
-
-[SajidX IDE](https://sajidx-ide.vercel.app/)
+https://remarkable-crisp-3dd9bd.netlify.app
 
 ## 👨‍💻 Author
 
