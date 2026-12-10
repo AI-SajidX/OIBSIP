@@ -1,0 +1,413 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>SajidX IDE | Code. Compile. Create.</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-content">
+
+            <a href="#" class="logo">
+                Sajid<span>X</span>
+                <small>IDE</small>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <a
+                href="https://sajidx-ide.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="nav-button"
+            >
+                Open IDE <i data-lucide="external-link"></i>
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <div class="tag">
+                        <span class="status-dot"></span>
+                        YOUR ONLINE CODING SPACE
+                    </div>
+
+                    <h1>
+                        Code Without
+                        <span>Limits.</span>
+                    </h1>
+
+                    <p>
+                        A simple and powerful online coding environment designed
+                        to help developers write, compile, and experiment with
+                        code effortlessly.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="https://sajidx-ide.vercel.app/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="primary-button"
+                        >
+                            Start Coding
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+
+                        <a href="#features" class="secondary-button">
+                            Explore Features
+                        </a>
+
+                    </div>
+
+                    <div class="hero-info">
+                        <span>
+                            <i data-lucide="check-circle-2"></i>
+                            Browser Based
+                        </span>
+
+                        <span>
+                            <i data-lucide="check-circle-2"></i>
+                            Developer Friendly
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <!-- Code Preview -->
+                <div class="code-card">
+
+                    <div class="code-header">
+
+                        <div class="window-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <p>main.cpp</p>
+
+                        <span class="language">C++</span>
+
+                    </div>
+
+
+                    <div class="code-body">
+
+                        <p>
+                            <span class="line">01</span>
+                            <span class="purple">#include</span>
+                            <span class="green">&lt;iostream&gt;</span>
+                        </p>
+
+                        <p>
+                            <span class="line">02</span>
+                        </p>
+
+                        <p>
+                            <span class="line">03</span>
+                            <span class="purple">using namespace</span>
+                            std;
+                        </p>
+
+                        <p>
+                            <span class="line">04</span>
+                        </p>
+
+                        <p>
+                            <span class="line">05</span>
+                            <span class="purple">int</span> main() {
+                        </p>
+
+                        <p>
+                            <span class="line">06</span>
+                            &nbsp;&nbsp;cout
+                            <span class="yellow">&lt;&lt;</span>
+                            <span class="green">"Hello, World!"</span>;
+                        </p>
+
+                        <p>
+                            <span class="line">07</span>
+                            &nbsp;&nbsp;<span class="purple">return</span>
+                            0;
+                        </p>
+
+                        <p>
+                            <span class="line">08</span>
+                            }
+                        </p>
+
+                    </div>
+
+
+                    <!-- Terminal -->
+                    <div class="terminal">
+
+                        <div class="terminal-title">
+                            <i data-lucide="terminal"></i>
+                            OUTPUT
+                        </div>
+
+                        <p>Hello, World!</p>
+
+                        <p class="success">
+                            Process finished successfully.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <!-- Features Section -->
+        <section class="features section-padding" id="features">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        WHY SAJIDX IDE?
+                    </span>
+
+                    <h2>
+                        Everything You Need to
+                        <span>Start Coding</span>
+                    </h2>
+
+                    <p>
+                        Explore a simple and efficient coding experience
+                        built for developers and programming learners.
+                    </p>
+
+                </div>
+
+
+                <!-- Features Grid -->
+                <div class="features-grid">
+
+
+                    <!-- Feature 1 -->
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            <i data-lucide="code-2"></i>
+                        </div>
+
+                        <h3>Clean Code Editor</h3>
+
+                        <p>
+                            Write and edit your code in a clean and
+                            developer-friendly environment.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Feature 2 -->
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            <i data-lucide="zap"></i>
+                        </div>
+
+                        <h3>Fast Compilation</h3>
+
+                        <p>
+                            Compile and test your C and C++ programs
+                            through an online environment.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Feature 3 -->
+                    <div class="feature-card">
+
+                        <div class="feature-icon">
+                            <i data-lucide="layout-dashboard"></i>
+                        </div>
+
+                        <h3>Simple Interface</h3>
+
+                        <p>
+                            Enjoy a straightforward interface designed
+                            to keep your coding workflow simple.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- About Section -->
+        <section class="about section-padding" id="about">
+
+            <div class="container about-content">
+
+                <div class="about-text">
+
+                    <span class="section-label">
+                        ABOUT THE PROJECT
+                    </span>
+
+                    <h2>
+                        Built for Learning.
+                        <span>Designed for Developers.</span>
+                    </h2>
+
+                    <p>
+                        SajidX IDE is an online code editor project created
+                        to provide a simple space for writing, compiling,
+                        and testing programs.
+                    </p>
+
+                    <p>
+                        The goal is to make programming more accessible
+                        through a clean interface and a smooth coding experience.
+                    </p>
+
+                    <a
+                        href="https://sajidx-ide.vercel.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="primary-button"
+                    >
+                        Try SajidX IDE
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- About Card -->
+                <div class="about-box">
+
+                    <div class="about-box-content">
+
+                        <span class="big-x">X</span>
+
+                        <h3>SajidX IDE</h3>
+
+                        <p>Code. Compile. Create.</p>
+
+                        <div class="tech-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>C++</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <a href="#" class="logo">
+                    Sajid<span>X</span>
+                    <small>IDE</small>
+                </a>
+
+                <p>Code. Compile. Create.</p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+
+                <a
+                    href="https://github.com/AI-SajidX"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub
+                    <i data-lucide="github"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="container copyright">
+
+            <p>© 2026 SajidX IDE. All rights reserved.</p>
+
+            <p>Designed with passion by Sajid.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
